@@ -91,3 +91,25 @@ FIN
 2. Vrai, dans un logigramme une décision (réponse à une condition) se fais sous forme de rectangle
 3. Faux, avant d'effectuer des requêtes, il faut bien indiqué les variables et les valeurs qu'on utilisé (LIRE...)
 
+###     Partie B - Le magasin a-t-il atteint son objectif ?
+
+DEBUT 
+    LIRE PrixTTC-unitaire-semaine
+    LIRE Quantité-vendu-semaine
+    CA-semaine <- PrixTTC-unitaire-semaine * Quantité-vendu-semaine
+FIN 
+
+DEBUT 
+    LIRE id_vente
+    id
+    Compteur -> 0
+    Si   >
+  
+DEBUT 
+    LIRE Objectif
+    LIRE CA
+    SI CA >= Objectif ALORS 
+        CA <- Objectif_atteint
+    SINON 
+        
+
