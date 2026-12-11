@@ -94,22 +94,31 @@ FIN
 ###     Partie B - Le magasin a-t-il atteint son objectif ?
 
 DEBUT 
-    LIRE PrixTTC-unitaire-semaine
-    LIRE Quantité-vendu-semaine
-    CA-semaine <- PrixTTC-unitaire-semaine * Quantité-vendu-semaine
-FIN 
-
-DEBUT 
-    LIRE id_vente
-    id
-    Compteur -> 0
-    Si   >
-  
-DEBUT 
-    LIRE Objectif
-    LIRE CA
-    SI CA >= Objectif ALORS 
-        CA <- Objectif_atteint
+    LIRE Liste_montants
+    LIRE objectif
+    ca <- 0
+    resultat <- 0
+    nombre_de_ventes <- 0
+    POUR CHAQUE montants DE Liste_montants FAIRE
+        ca <- ca + montants
+        nombre_de_ventes <- nombre_de_ventes + 1
+    FIN POUR
+    AFFICHER ca, nombre_de_ventes
+    
+    SI ca >= objectif ALORS
+        AFFICHER "Objectif atteint"
     SINON 
-        
+        resultat <-  objectif - CA
+        AFFICHER  " Objectif non-atteint, il manque" resulat "€"
+    FIN SI
+FIN
 
+
+2. ![alt text](image-3.png)
+
+3. ![alt text](image-4.png)
+
+
+###     Partie C - Auto-évaluation
+
+![alt text](image-5.png)
