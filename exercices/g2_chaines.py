@@ -101,3 +101,9 @@ print(la_vente)
 print(ligne.startswith("V"))
 print(f"Vente {id_vente}|{magasin}| {quantite} * {prix_unitaire}= {la_vente}")
 print (f"Identifiant valide : {libelle.startswith("Jus")} ")
+
+
+###  1. J'ai fais 1 à 2 modification par éléments. Elle étaient toute visible à l'oiel nu exepter la virgule 
+###         dans le prix unitaire 
+####  2. Les boucles, un automatisme faciliterais le nettoyage 
+
