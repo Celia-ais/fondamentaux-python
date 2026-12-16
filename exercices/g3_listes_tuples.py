@@ -164,3 +164,7 @@ print(analyse[:3])
 
 jours_semaine = list(jours)
 print("-".join(jours_semaine))
+
+### 1. Parce que on ne peut pas modifier un tuple j'ai du creer une copie de la semaine pour la modifier 
+###     Parfois les données sont tellemnt importante qu'on ne peut pas se permettre de les modifier.
+### 2. Sa peut etre justifier lorsque cette petite valeur est disproportionner au autres valeurs. 
